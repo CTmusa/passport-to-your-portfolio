@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Reveal } from "../components/site/Reveal";
+import gbvWelcome from "../assets/gbv-tete-a-tete-welcome.jpeg.asset.json";
 
 export const Route = createFileRoute("/work/gbv")({
   head: () => ({
@@ -47,6 +48,24 @@ function GbvCase() {
             {[['Role', 'Product Manager'], ['Organisation', 'CEWHIN'], ['Build', 'Version 2'], ['Platforms', 'Android and iOS']].map(([label, value]) => <div key={label}><dt className="kicker">{label}</dt><dd className="mt-2 text-foreground">{value}</dd></div>)}
           </dl>
           <p className="mt-6 text-sm text-muted-foreground">Team: Product Manager, UI/UX Designer, and Mobile Developer.</p>
+        </Reveal>
+      </section>
+
+      <section
+        aria-label="GBV Tete-a-Tete app image"
+        className="mx-auto max-w-5xl px-6 pt-12 md:px-10"
+      >
+        <Reveal>
+          <figure>
+            <img
+              src={gbvWelcome.url}
+              alt="GBV Tete-a-Tete app welcome screen, with an illustration of three people and text describing a safe, supportive, confidential space for survivors and allies."
+              className="mx-auto h-auto max-h-[42rem] w-auto max-w-full rounded-lg border border-border/60"
+            />
+            <figcaption className="mt-3 text-sm text-muted-foreground">
+              GBV Tete-a-Tete app welcome screen
+            </figcaption>
+          </figure>
         </Reveal>
       </section>
 

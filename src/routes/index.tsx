@@ -3,6 +3,7 @@ import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { Reveal } from "../components/site/Reveal";
 import lawmaBillingLogin from "../assets/lawma-billing-login.png.asset.json";
 import softsuiteAccountSetup from "../assets/softsuite-account-setup.png.asset.json";
+import gbvWelcome from "../assets/gbv-tete-a-tete-welcome.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -57,8 +58,8 @@ const featured = [
     title: "GBV Tete-a-Tete",
     blurb: "Managed CEWHIN’s second build for Android and iOS — improving chat reliability and accessibility through discovery with users, including a visually impaired GBV advocate.",
     metric: "Accessibility-informed delivery",
-    image: null,
-    imageAlt: "",
+    image: gbvWelcome.url,
+    imageAlt: "GBV Tete-a-Tete app welcome screen, with an illustration of three people and text describing a safe, supportive, confidential space for survivors and allies.",
     year: "Version 2",
   },
 ] as const;
