@@ -76,7 +76,7 @@ function Home() {
               I build products that turn <em className="italic text-accent">user pain</em> into measurable impact.
             </h1>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              I'm Claudia — a Product Manager with a foundation in communications and community
+              I'm Claudia, a Product Manager with a foundation in communications and community
               development. I've spent 3 years building and improving B2B SaaS products, working
               across public and private sectors to solve real customer problems.
             </p>
